@@ -2,6 +2,8 @@
 
 Reproduction package for the paper *A Hypothesis-Driven Evaluation of Conditional Gains in Generative Augmentation for Cross-Domain Image Quality Assessment* (submitted to Journal of Electronic Imaging).
 
+**Reviewers:** see `docs/REVIEWER_GUIDE.md` for a quick inspection path (no execution required).
+
 ## What this repository contains
 
 This study tests whether reported gains of generative augmentation in few-shot cross-domain no-reference image quality assessment (NR-IQA) survive a controlled, reference-clustered evaluation. The repository contains the analysis scripts, result tables, and split definitions needed to reproduce every number reported in the paper.
@@ -55,6 +57,8 @@ Python 3.8+, PyTorch 1.12+, numpy, pandas, scipy, scikit-learn, Pillow. See `req
 CPU is sufficient for all experiments once features are cached. The main setting trains a 0.13 M-parameter MLP on frozen CLIP features.
 
 ## Reproducing the headline result
+
+The commands below were run on a Linux instance with working root `/mnt/workspace/genaug`. On another machine, update the `ROOT`/path variables at the top of each script and place the datasets and CLIP weights as described above. `docs/REVIEWER_GUIDE.md` details these two adjustments.
 
 ```bash
 # 1. prepare datasets and cache frozen CLIP features
