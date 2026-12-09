@@ -2,7 +2,15 @@
 
 Every script and result file in this repository, with the paper component it supports.
 
+## docs
+
+- `REVIEWER_GUIDE.md` — how reviewers inspect the package and re-run experiments
+
 ## scripts/data_prep
+
+## docs
+
+- `REVIEWER_GUIDE.md` — how reviewers inspect the package and re-run experiments
 
 ## scripts/data_prep
 
