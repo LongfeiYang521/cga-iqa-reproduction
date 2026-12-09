@@ -136,7 +136,7 @@ def main():
     print(f"    DMOS 范围: [{df['dmos'].min():.2f}, {df['dmos'].max():.2f}]")
     print("    前3行预览:")
     print(df.head(3).to_string(index=False))
-    print(f"\n✅ LIVE 数据集准备完成：{len(df)} 张失真图（与磁盘 {total_disk} 张完全一致）")
+    print(f"\nLIVE 数据集准备完成：{len(df)} 张失真图（与磁盘 {total_disk} 张完全一致）")
 
 
 if __name__ == "__main__":
